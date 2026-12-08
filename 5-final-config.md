@@ -101,10 +101,10 @@ This page covers the final steps to make the server operational and connect clie
 
 ## 5.3. Install ATAK Client Certificates on Android
 
-To securely connect your clients to the TAK server, you must install the generated PKCS#12 (.p12) certificates on your devices. Ensure you have obtained `truststore-root.p12` (or your environment's specific intermediate CA `.p12`) and `user.p12` (your individual user certificate) before proceeding.
+To securely connect your clients to the TAK server, you must install the generated PKCS#12 (.p12) certificates on your devices. Ensure you have obtained `truststore-TAK-ID-CA-01.p12` (or your environment's specific intermediate CA `.p12`) and `user.p12` (your individual user certificate) before proceeding.
 
 1. **Transfer Certificates to Device:**
-   Copy `truststore-root.p12` and `user.p12` directly to your Android device's local storage (e.g., via USB transfer, secure file transfer, or download folder).
+   Copy `truststore-TAK-ID-CA-01.p12` and `user.p12` directly to your Android device's local storage (e.g., via USB transfer, secure file transfer, or download folder).
 
 2. **Navigate to Server Settings in ATAK:**
    Open ATAK and navigate to:
@@ -119,7 +119,7 @@ To securely connect your clients to the TAK server, you must install the generat
 
 4. **Import the Trust Store Certificate:**
    * Tap `Import Trust Store`.
-   * Browse and select your `truststore-root.p12` file.
+   * Browse and select your `truststore-TAK-ID-CA-01.p12` file.
    * Enter the Trust Store Certificate passphrase.
 
 5. **Import the Client Certificate:**
@@ -139,7 +139,7 @@ The same `.p12` certificate files are used to secure administrative web-based ac
    * **Firefox:** Go to `Settings` -> `Privacy & Security` -> Scroll to `Certificates` -> Click `View Certificates`.
 
 2. **Import the Security Certificates:**
-   * Import your `truststore-root.p12` file into the `Authorities` (or `Trusted Root Certification Authorities`) tab.
+   * Import your `truststore-TAK-ID-CA-01.p12` file into the `Authorities` (or `Trusted Root Certification Authorities`) tab.
    * Import your `admin.p12` file into the `Your Certificates` (or `Personal`) tab.
    * Enter the respective certificate passphrases when prompted.
 
