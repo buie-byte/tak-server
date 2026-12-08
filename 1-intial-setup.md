@@ -17,7 +17,7 @@ To ensure a stable TAK Server deployment, verify your environment matches the sp
 > [!WARNING]
 > **Operating System Compatibility:** Avoid installing Debian Trixie OS on a Raspberry Pi. It lacks the required stable Java 17 dependencies.
 > <br>
-> <br>**Java Version Compatibility:** TAK Server **requires Java 17 (OpenJDK-17)**. It will fail to initialize if run on Java 11 or Java 21.
+> <br>**Java Version Compatibility:** TAK Server 5.8 **requires Java 17 (OpenJDK-17)**. It will fail to initialize if run on Java 11 or Java 21.
 
 ## 1.2 RAM Utilization Baselines
 Choose your desktop environment configuration based on your hardware constraints:
