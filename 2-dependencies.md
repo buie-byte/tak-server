@@ -57,6 +57,8 @@ TAK Server needs PostgreSQL (the database) and PostGIS (the mapping extension) t
    ```bash
    sudo curl https://www.postgresql.org/media/keys/ACCC4CF8.asc --output /etc/apt/keyrings/postgresql.asc
    ```
+> [!NOTE]
+> If the `curl` command does not work, install it using `sudo apt install curl`.
 
 4. **Register the PostgreSQL Software Source:**  
    Create a software source configuration file to instruct your package manager to fetch the database files directly from PostgreSQL servers using the downloaded key:
