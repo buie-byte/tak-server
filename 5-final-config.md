@@ -70,7 +70,7 @@ This page covers the final steps to make the server operational and connect clie
    Locate the `<security>` block and modify the `<tls>` entry. Update the `keystoreFile` and `truststoreFile` attributes to match the certificates you generated in Step 4:
    ```xml
    <security>
-       <tls context="TLSv1" keymanager="SunX509" keystore="JKS" keystoreFile="certs/files/takserver.jks" keystorePass="atakatak" truststore="JKS" truststoreFile="certs/files/truststore-TAK-ID-CA-02.jks" truststorePass="atakatak">
+       <tls context="TLSv1" keymanager="SunX509" keystore="JKS" keystoreFile="certs/files/takserver.jks" keystorePass="atakatak" truststore="JKS" truststoreFile="certs/files/truststore-TAK-ID-CA-01.jks" truststorePass="atakatak">
        </tls>
    </security>
    ```
