@@ -1,31 +1,48 @@
-# Certificates & keys generated while following the guide
+# ---------------------------------------------
+# TAK Server: never commit these
+# ---------------------------------------------
+
+# Certificates, keys and truststores
 *.p12
 *.pfx
+*.jks
 *.pem
 *.key
 *.crt
 *.csr
-*.jks
-*.truststore
+*.cer
+*.der
+*.srl
 certs/
+files/
 
-# TAK Server installers & real configs (CoreConfig holds passwords)
+# TAK Server packages (download from tak.gov, do not redistribute)
 takserver*.deb
 takserver*.rpm
 takserver*.zip
-CoreConfig.xml
-*.local.xml
+*.deb
+*.rpm
 
-# ZeroTier identity
-identity.secret
-identity.public
+# Data packages that may contain certs
+*.zip
+
+# Local config that may contain passwords
+CoreConfig.xml
+TAKIgniteConfig.xml
+*.env
+.env*
 
 # Logs
 *.log
 logs/
 
-# Editor / OS
-.vscode/
-.idea/
+# ---------------------------------------------
+# OS / editor clutter
+# ---------------------------------------------
 .DS_Store
 Thumbs.db
+desktop.ini
+*.swp
+*~
+.vscode/
+.idea/
