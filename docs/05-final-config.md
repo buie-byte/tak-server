@@ -153,4 +153,4 @@ The same `.p12` certificate files are used to secure administrative web-based ac
 
 Your core TAK Server deployment, firewall protection, certificate mapping, and client software profiles are now fully established.
 
-➡️ **[Step 6: ZeroTier Setup](./6-zerotier.md)**
+➡️ **[Step 6: ZeroTier Setup](./06-zerotier.md)**
